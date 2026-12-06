@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhila Tripuramalla | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            text-align: center;
+            padding: 4rem 1.5rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #1e40af;
+            padding: 0.6rem 1.4rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0.3rem;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #e2e8f0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            margin-bottom: 3rem;
+        }
+        h2 {
+            font-size: 1.6rem;
+            color: #0f172a;
+            border-bottom: 2px solid #2563eb;
+            display: inline-block;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.2rem;
+        }
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+        .skill-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 0.4rem 1rem;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+        .card h3 {
+            margin-bottom: 0.5rem;
+            color: #1e293b;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: #475569;
+            margin-bottom: 1rem;
+        }
+        .card a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #0f172a;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tripuramalla Uma Venkata Akhila</h1>
+        <p>Aspiring Software Developer | Python & Generative AI Enthusiast</p>
+        <a href="https://github.com/akhila-tripuramalla" target="_blank" class="btn">GitHub</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am passionate about problem-solving, Python programming, and building practical applications using Generative AI and Web Technologies. Currently sharpening my data structures & algorithms skills and exploring full-stack development.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Python 3</span>
+                <span class="skill-tag">HTML5 & CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Data Structures & Algorithms</span>
+                <span class="skill-tag">Generative AI & Prompt Engineering</span>
+                <span class="skill-tag">Git & GitHub</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="card">
+                    <h3>AI Poetry Generator</h3>
+                    <p>A Generative AI project built using ChatGPT & prompt engineering techniques to generate creative poetry based on user themes.</p>
+                    <a href="https://github.com/akhila-tripuramalla" target="_blank">View on GitHub →</a>
+                </div>
+                <div class="card">
+                    <h3>Algorithmic Problem Solving</h3>
+                    <p>Collection of optimized Python 3 solutions for competitive programming challenges on HackerRank and LeetCode.</p>
+                    <a href="https://github.com/akhila-tripuramalla" target="_blank">View on GitHub →</a>
+                </div>
+                <div class="card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Responsive personal website built with clean HTML5 and CSS3, hosted live on GitHub Pages.</p>
+                    <a href="https://akhila-tripuramalla.github.io" target="_blank">Live Demo →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Feel free to reach out for collaborations or opportunities!</p>
+            <p style="margin-top: 0.5rem;"><strong>Email:</strong> your.email@example.com</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/akhila-tripuramalla" target="_blank">github.com/akhila-tripuramalla</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Tripuramalla Uma Venkata Akhila. Built with GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
